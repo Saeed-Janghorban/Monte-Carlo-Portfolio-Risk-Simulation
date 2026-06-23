@@ -219,10 +219,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Custom rules for Quantitative Finance Portfolio Simulator
-# Ignore all CSV datasets to prevent large file uploads (GitHub 50MB/100MB limit)
-data/*.csv
-*.csv
+#VS code
+.vscode/
+
 # Ignore Matplotlib or Seaborn output images
 *.png
 *.jpg
