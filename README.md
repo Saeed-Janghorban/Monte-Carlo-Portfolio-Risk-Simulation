@@ -151,22 +151,6 @@ portfolio-risk-simulator/
 
 ---
 
-## Technologies Used
-
-* Python
-* NumPy
-* Pandas
-* Matplotlib
-* Seaborn
-
----
-
-## License
-
-This project is licensed under the MIT License.
-
----
-
 ## Author
 
 Saeed Janghorban
